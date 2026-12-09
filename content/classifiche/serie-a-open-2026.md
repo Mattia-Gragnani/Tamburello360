@@ -2,7 +2,7 @@
 serie: A
 tipo: outdoor
 year: 2026
-updated: 2026-12-08T23:59:45.447Z
+updated: 2026-12-09T11:03:53.209Z
 teams:
   - position: 1
     name: Dossena
