@@ -2,7 +2,7 @@
 serie: B
 tipo: outdoor
 year: 2026
-updated: 2026-12-30T16:28:02.581Z
+updated: 2026-12-30T22:23:35.817Z
 teams:
   - position: 1
     name: Noarna
