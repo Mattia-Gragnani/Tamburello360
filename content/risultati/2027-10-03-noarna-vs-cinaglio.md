@@ -1,0 +1,14 @@
+---
+id: 2027-10-03-noarna-vs-cinaglio
+date: 2027-10-03T14:30:00.000+01:00
+serie: Serie B Open
+tipo: outdoor
+giornata: 1
+home_team: Noarna
+away_team: Cinaglio
+home_score: 2
+away_score: 1
+tiebreak: true
+giocata: true
+auto_generated: true
+---

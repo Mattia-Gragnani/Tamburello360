@@ -1,0 +1,14 @@
+---
+id: 2027-04-04-segno-vs-arcene
+date: 2027-04-04T15:30:00.000+01:00
+serie: Serie A Open
+tipo: outdoor
+giornata: 2
+home_team: Segno
+away_team: Arcene
+home_score: 2
+away_score: 0
+tiebreak: false
+giocata: true
+auto_generated: true
+---

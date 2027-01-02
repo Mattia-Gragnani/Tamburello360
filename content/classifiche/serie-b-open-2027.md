@@ -2,76 +2,76 @@
 serie: B
 tipo: outdoor
 year: 2027
-updated: 2027-01-01T22:09:16.009Z
+updated: 2027-01-02T02:51:32.117Z
 teams:
   - position: 1
     name: Noarna
-    points: 69
-    wins: 23
+    points: 138
+    wins: 46
     draws: 0
-    losses: 4
-    played: 27
+    losses: 8
+    played: 54
   - position: 2
     name: Cereta
-    points: 42
-    wins: 14
+    points: 84
+    wins: 28
     draws: 0
-    losses: 11
-    played: 25
+    losses: 22
+    played: 50
   - position: 3
     name: Castelnuovo
-    points: 42
-    wins: 13
+    points: 84
+    wins: 26
     draws: 0
-    losses: 11
-    played: 24
+    losses: 22
+    played: 48
   - position: 4
     name: Cinaglio
-    points: 37
-    wins: 13
+    points: 74
+    wins: 26
     draws: 0
-    losses: 11
-    played: 24
+    losses: 22
+    played: 48
   - position: 5
     name: Arcene
-    points: 30
-    wins: 9
+    points: 60
+    wins: 18
     draws: 0
-    losses: 13
-    played: 22
+    losses: 26
+    played: 44
   - position: 6
     name: Fumane
-    points: 29
-    wins: 11
+    points: 58
+    wins: 22
     draws: 0
-    losses: 13
-    played: 24
+    losses: 26
+    played: 48
   - position: 7
     name: Cavaion
-    points: 27
-    wins: 11
+    points: 54
+    wins: 22
     draws: 0
-    losses: 11
-    played: 22
+    losses: 22
+    played: 44
   - position: 8
     name: Fontigo
-    points: 27
-    wins: 9
+    points: 54
+    wins: 18
     draws: 0
-    losses: 13
-    played: 22
+    losses: 26
+    played: 44
   - position: 9
     name: Valle San Felice
-    points: 27
-    wins: 9
+    points: 54
+    wins: 18
     draws: 0
-    losses: 14
-    played: 23
+    losses: 28
+    played: 46
   - position: 10
     name: Sporminore
-    points: 24
-    wins: 6
+    points: 48
+    wins: 12
     draws: 0
-    losses: 17
-    played: 23
+    losses: 34
+    played: 46
 ---

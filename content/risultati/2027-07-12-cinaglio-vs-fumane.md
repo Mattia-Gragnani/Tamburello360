@@ -1,0 +1,14 @@
+---
+id: 2027-07-12-cinaglio-vs-fumane
+date: 2027-07-12T16:00:00.000+01:00
+serie: Serie B Open
+tipo: outdoor
+giornata: 17
+home_team: Cinaglio
+away_team: Fumane
+home_score: 2
+away_score: 0
+tiebreak: false
+giocata: true
+auto_generated: true
+---

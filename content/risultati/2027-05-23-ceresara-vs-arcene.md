@@ -1,0 +1,14 @@
+---
+id: 2027-05-23-ceresara-vs-arcene
+date: 2027-05-23T15:15:00.000+01:00
+serie: Serie A Open
+tipo: outdoor
+giornata: 9
+home_team: Ceresara
+away_team: Arcene
+home_score: 2
+away_score: 1
+tiebreak: true
+giocata: true
+auto_generated: true
+---

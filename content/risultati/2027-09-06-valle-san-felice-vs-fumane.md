@@ -1,0 +1,14 @@
+---
+id: 2027-09-06-valle-san-felice-vs-fumane
+date: 2027-09-06T15:00:00.000+01:00
+serie: Serie B Open
+tipo: outdoor
+giornata: 3
+home_team: Valle San Felice
+away_team: Fumane
+home_score: 2
+away_score: 0
+tiebreak: false
+giocata: true
+auto_generated: true
+---

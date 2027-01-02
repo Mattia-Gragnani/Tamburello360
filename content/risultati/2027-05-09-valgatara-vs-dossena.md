@@ -1,0 +1,14 @@
+---
+id: 2027-05-09-valgatara-vs-dossena
+date: 2027-05-09T16:00:00.000+01:00
+serie: Serie A Open
+tipo: outdoor
+giornata: 7
+home_team: Valgatara
+away_team: Dossena
+home_score: 0
+away_score: 2
+tiebreak: false
+giocata: true
+auto_generated: true
+---

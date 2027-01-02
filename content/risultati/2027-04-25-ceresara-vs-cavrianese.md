@@ -1,0 +1,14 @@
+---
+id: 2027-04-25-ceresara-vs-cavrianese
+date: 2027-04-25T15:30:00.000+01:00
+serie: Serie A Open
+tipo: outdoor
+giornata: 5
+home_team: Ceresara
+away_team: Cavrianese
+home_score: 2
+away_score: 0
+tiebreak: false
+giocata: true
+auto_generated: true
+---

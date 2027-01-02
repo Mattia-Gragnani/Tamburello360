@@ -2,76 +2,76 @@
 serie: A
 tipo: outdoor
 year: 2027
-updated: 2027-01-01T22:09:16.010Z
+updated: 2027-01-02T02:51:32.119Z
 teams:
   - position: 1
     name: Dossena
-    points: 51
-    wins: 17
+    points: 102
+    wins: 34
     draws: 0
-    losses: 1
-    played: 18
+    losses: 2
+    played: 36
   - position: 2
     name: Solferino
-    points: 46
-    wins: 15
+    points: 92
+    wins: 30
     draws: 0
-    losses: 3
-    played: 18
+    losses: 6
+    played: 36
   - position: 3
     name: Ceresara
-    points: 38
-    wins: 13
+    points: 76
+    wins: 26
     draws: 0
-    losses: 5
-    played: 18
+    losses: 10
+    played: 36
   - position: 4
     name: Segno
-    points: 36
-    wins: 13
+    points: 72
+    wins: 26
     draws: 0
-    losses: 5
-    played: 18
+    losses: 10
+    played: 36
   - position: 5
     name: Arcene
-    points: 34
-    wins: 11
-    draws: 0
-    losses: 7
-    played: 18
-  - position: 6
-    name: Castellaro
-    points: 21
-    wins: 7
-    draws: 0
-    losses: 11
-    played: 18
-  - position: 7
-    name: Cavrianese
-    points: 20
-    wins: 6
-    draws: 0
-    losses: 12
-    played: 18
-  - position: 8
-    name: Bardolino
-    points: 11
-    wins: 4
+    points: 68
+    wins: 22
     draws: 0
     losses: 14
-    played: 18
+    played: 36
+  - position: 6
+    name: Castellaro
+    points: 42
+    wins: 14
+    draws: 0
+    losses: 22
+    played: 36
+  - position: 7
+    name: Cavrianese
+    points: 40
+    wins: 12
+    draws: 0
+    losses: 24
+    played: 36
+  - position: 8
+    name: Bardolino
+    points: 22
+    wins: 8
+    draws: 0
+    losses: 28
+    played: 36
   - position: 9
     name: Valgatara
-    points: 7
-    wins: 2
+    points: 14
+    wins: 4
     draws: 0
-    losses: 16
-    played: 18
+    losses: 32
+    played: 36
   - position: 10
     name: Castelli Calepio
-    points: 6
-    wins: 2
+    points: 12
+    wins: 4
     draws: 0
-    losses: 16
-    played: 18
+    losses: 32
+    played: 36
 ---
